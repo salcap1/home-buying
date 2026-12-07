@@ -41,22 +41,22 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/eslintrc": "^3.3.7",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@types/leaflet": "^1.9.22",
-    "@types/node": "^26.6.3",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "@vitest/coverage-v8": "5.0.5",
-    "eslint": "^9.39.5",
-    "eslint-config-next": "^15.5.4",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.5.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.5.1",
-    "prettier": "^3.9.9",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.3.3",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "vitest": "^5.0.2"
   }
 }
